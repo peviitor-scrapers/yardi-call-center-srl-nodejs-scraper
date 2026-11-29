@@ -5,6 +5,10 @@ import { validateAndGetCompany } from "./company.js";
 import { querySOLR, deleteJobByUrl, upsertJobs, upsertCompany } from "./solr.js";
 import { generateJobsMarkdown } from "./src/markdown-generator.js";
 import companyConfig from "./config/company.js";
+import { readFileSync } from "node:fs";
+const ROMANIAN_LOCALITIES = new Set(
+  JSON.parse(readFileSync(new URL("./config/ro-localities.json", import.meta.url), "utf8")).map((n) => n.toLowerCase())
+);
 
 const COMPANY_CIF = companyConfig.cif;
 const JOB_BASE = companyConfig.apiBase;
@@ -175,6 +179,7 @@ function transformJobsForSOLR(payload) {
   ];
 
   const citySet = new Set(romanianCities.map(c => c.toLowerCase()));
+  for (const name of ROMANIAN_LOCALITIES) citySet.add(name);
 
   const normalizeWorkmode = (wm) => {
     if (!wm) return undefined;
