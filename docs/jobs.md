@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, BLD. 21 DECEMBRIE 1989, NR.77, CLĂDIREA A-B. THE OFFICE. CAMERA 3.1, ET.3 |
 | Website | [https://yardiromania.ro](https://yardiromania.ro) |
 | Careers | [https://yardiromania.breezy.hr](https://yardiromania.breezy.hr) |
-| Last Scraped | 2026-12-02 |
+| Last Scraped | 2026-12-03 |
 
-## Current Job Listings (8)
+## Current Job Listings (7)
 
-_Generated: 2026-12-02T00:53:15.678Z_
+_Generated: 2026-12-03T06:01:42.004Z_
 
 ### Marketing Analyst II – Digital & Performance Analytics
 
@@ -66,14 +66,6 @@ _Generated: 2026-12-02T00:53:15.678Z_
 ### Software Development Engineer II (.NET)
 
 - **URL:** [https://yardiromania.breezy.hr/p/b8bddeaaff1201-software-development-engineer-ii-net](https://yardiromania.breezy.hr/p/b8bddeaaff1201-software-development-engineer-ii-net)
-- **Work Mode:** hybrid
-- **Location:** Cluj-Napoca
-- **Tags:** programming
-- **Status:** scraped
-
-### Software Development Engineer II (Web)
-
-- **URL:** [https://yardiromania.breezy.hr/p/a17da8d3207301-software-development-engineer-ii-web](https://yardiromania.breezy.hr/p/a17da8d3207301-software-development-engineer-ii-web)
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca
 - **Tags:** programming
