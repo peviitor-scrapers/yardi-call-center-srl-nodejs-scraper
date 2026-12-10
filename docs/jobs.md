@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, BLD. 21 DECEMBRIE 1989, NR.77, CLĂDIREA A-B. THE OFFICE. CAMERA 3.1, ET.3 |
 | Website | [https://yardiromania.ro](https://yardiromania.ro) |
 | Careers | [https://yardiromania.breezy.hr](https://yardiromania.breezy.hr) |
-| Last Scraped | 2026-12-09 |
+| Last Scraped | 2026-12-10 |
 
-## Current Job Listings (8)
+## Current Job Listings (7)
 
-_Generated: 2026-12-09T19:49:32.087Z_
+_Generated: 2026-12-10T21:47:30.135Z_
 
 ### Associate Technical Account Manager
 
@@ -35,14 +35,6 @@ _Generated: 2026-12-09T19:49:32.087Z_
 ### PPC Specialist II – Paid Advertising (B2B)
 
 - **URL:** [https://yardiromania.breezy.hr/p/35a09dc6b2e001-ppc-specialist-ii-paid-advertising-b2b](https://yardiromania.breezy.hr/p/35a09dc6b2e001-ppc-specialist-ii-paid-advertising-b2b)
-- **Work Mode:** on-site
-- **Location:** Cluj-Napoca
-- **Tags:** marketing
-- **Status:** scraped
-
-### SEO Engineer II (WeWork)
-
-- **URL:** [https://yardiromania.breezy.hr/p/81a70a584a6901-seo-engineer-ii-wework](https://yardiromania.breezy.hr/p/81a70a584a6901-seo-engineer-ii-wework)
 - **Work Mode:** on-site
 - **Location:** Cluj-Napoca
 - **Tags:** marketing
