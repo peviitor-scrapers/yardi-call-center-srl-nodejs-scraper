@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, BLD. 21 DECEMBRIE 1989, NR.77, CLĂDIREA A-B. THE OFFICE. CAMERA 3.1, ET.3 |
 | Website | [https://yardiromania.ro](https://yardiromania.ro) |
 | Careers | [https://yardiromania.breezy.hr](https://yardiromania.breezy.hr) |
-| Last Scraped | 2026-12-10 |
+| Last Scraped | 2026-12-11 |
 
-## Current Job Listings (7)
+## Current Job Listings (6)
 
-_Generated: 2026-12-10T21:47:30.135Z_
+_Generated: 2026-12-11T22:44:32.880Z_
 
 ### Associate Technical Account Manager
 
@@ -22,14 +22,6 @@ _Generated: 2026-12-10T21:47:30.135Z_
 - **Work Mode:** hybrid
 - **Location:** Cluj-Napoca
 - **Tags:** client support and consultancy
-- **Status:** scraped
-
-### Marketing Analyst II – Digital & Performance Analytics
-
-- **URL:** [https://yardiromania.breezy.hr/p/0d4e5819ce9a01-marketing-analyst-ii-digital-performance-analytics](https://yardiromania.breezy.hr/p/0d4e5819ce9a01-marketing-analyst-ii-digital-performance-analytics)
-- **Work Mode:** on-site
-- **Location:** Cluj-Napoca
-- **Tags:** marketing
 - **Status:** scraped
 
 ### PPC Specialist II – Paid Advertising (B2B)
