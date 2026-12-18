@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, BLD. 21 DECEMBRIE 1989, NR.77, CLĂDIREA A-B. THE OFFICE. CAMERA 3.1, ET.3 |
 | Website | [https://yardiromania.ro](https://yardiromania.ro) |
 | Careers | [https://yardiromania.breezy.hr](https://yardiromania.breezy.hr) |
-| Last Scraped | 2026-12-17 |
+| Last Scraped | 2026-12-18 |
 
-## Current Job Listings (6)
+## Current Job Listings (4)
 
-_Generated: 2026-12-17T12:13:54.717Z_
+_Generated: 2026-12-18T11:52:05.990Z_
 
 ### Associate Technical Account Manager
 
@@ -24,25 +24,9 @@ _Generated: 2026-12-17T12:13:54.717Z_
 - **Tags:** client support and consultancy
 - **Status:** scraped
 
-### PPC Specialist II – Paid Advertising (B2B)
-
-- **URL:** [https://yardiromania.breezy.hr/p/35a09dc6b2e001-ppc-specialist-ii-paid-advertising-b2b](https://yardiromania.breezy.hr/p/35a09dc6b2e001-ppc-specialist-ii-paid-advertising-b2b)
-- **Work Mode:** on-site
-- **Location:** Cluj-Napoca
-- **Tags:** marketing
-- **Status:** scraped
-
 ### Senior Graphic Designer – Multimedia Designer
 
 - **URL:** [https://yardiromania.breezy.hr/p/81d6720f400901-senior-graphic-designer-multimedia-designer](https://yardiromania.breezy.hr/p/81d6720f400901-senior-graphic-designer-multimedia-designer)
-- **Work Mode:** on-site
-- **Location:** Cluj-Napoca
-- **Tags:** marketing
-- **Status:** scraped
-
-### Senior Online Marketing Specialist (Social Media Management)
-
-- **URL:** [https://yardiromania.breezy.hr/p/293203ec14f401-senior-online-marketing-specialist-social-media-management](https://yardiromania.breezy.hr/p/293203ec14f401-senior-online-marketing-specialist-social-media-management)
 - **Work Mode:** on-site
 - **Location:** Cluj-Napoca
 - **Tags:** marketing
