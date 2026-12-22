@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, BLD. 21 DECEMBRIE 1989, NR.77, CLĂDIREA A-B. THE OFFICE. CAMERA 3.1, ET.3 |
 | Website | [https://yardiromania.ro](https://yardiromania.ro) |
 | Careers | [https://yardiromania.breezy.hr](https://yardiromania.breezy.hr) |
-| Last Scraped | 2026-12-21 |
+| Last Scraped | 2026-12-22 |
 
 ## Current Job Listings (4)
 
-_Generated: 2026-12-21T13:58:30.985Z_
+_Generated: 2026-12-22T13:19:12.681Z_
 
 ### Associate Technical Account Manager
 
@@ -24,10 +24,10 @@ _Generated: 2026-12-21T13:58:30.985Z_
 - **Tags:** client support and consultancy
 - **Status:** scraped
 
-### Senior Graphic Designer – Multimedia Designer
+### Graphic Designer II –  Visual & Motion Design
 
-- **URL:** [https://yardiromania.breezy.hr/p/81d6720f400901-senior-graphic-designer-multimedia-designer](https://yardiromania.breezy.hr/p/81d6720f400901-senior-graphic-designer-multimedia-designer)
-- **Work Mode:** on-site
+- **URL:** [https://yardiromania.breezy.hr/p/81d6720f400901-graphic-designer-ii-visual-motion-design](https://yardiromania.breezy.hr/p/81d6720f400901-graphic-designer-ii-visual-motion-design)
+- **Work Mode:** hybrid
 - **Location:** Cluj-Napoca
 - **Tags:** marketing
 - **Status:** scraped
